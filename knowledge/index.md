@@ -5,36 +5,36 @@
 
 | # | 项目名称 | 评分 | 标签 | 状态 | 更新日期 | 链接 |
 |---|---------|------|------|------|---------|------|
-| 1 | Leonxlnx/cinetic | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/Leonxlnx/cinetic) |
-| 2 | openhackai/OpenHack | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/openhackai/OpenHack) |
-| 3 | fastrepl/anarlog | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/fastrepl/anarlog) |
+| 1 | NVIDIA/NOCA | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/NVIDIA/NOCA) |
+| 2 | deepseek-ai/3FS | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/deepseek-ai/3FS) |
+| 3 | google/skills | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/google/skills) |
 | 4 | HKUDS/Vibe-Trading | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/HKUDS/Vibe-Trading) |
 | 5 | NVIDIA/garak | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/NVIDIA/garak) |
-| 6 | scenario-labs/skills | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/scenario-labs/skills) |
-| 7 | affaan-m/ECC | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/affaan-m/ECC) |
-| 8 | 1jehuang/jcode | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/1jehuang/jcode) |
-| 9 | HiveForensics-AI/knolo-core | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/HiveForensics-AI/knolo-core) |
-| 10 | deepseek-ai/3FS | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/deepseek-ai/3FS) |
-| 11 | Consilient persona induction from observed behaviour for user simulation by language models | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29581) |
-| 12 | NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29645) |
-| 13 | Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29654) |
-| 14 | Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29685) |
-| 15 | Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29693) |
-| 16 | From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29697) |
-| 17 | Encoding Move Recommendations using Hanabi Hints | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29698) |
-| 18 | History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29743) |
-| 19 | Delta Steering: Can RLVR Math Reasoning Transfer Across Models? | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29747) |
-| 20 | Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29759) |
-| 21 | TriAD: A Tri-Mode Autoregressive-Diffusion Language Model | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29567) |
-| 22 | LLMs Judge You Harshly When You Speak Figuratively | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29571) |
-| 23 | Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29610) |
-| 24 | Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29724) |
-| 25 | Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29853) |
-| 26 | Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29871) |
-| 27 | Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.29956) |
-| 28 | KNIT: Recovering the Passage That Top-k Truncation Cuts | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.30020) |
-| 29 | How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.30044) |
-| 30 | When Does Reranking Resolve Conflicts in Conversational Memory? | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.30091) |
+| 6 | alibaba/open-code-review | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/alibaba/open-code-review) |
+| 7 | openhackai/OpenHack | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/openhackai/OpenHack) |
+| 8 | MengTo/Skills | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/MengTo/Skills) |
+| 9 | 1jehuang/jcode | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/1jehuang/jcode) |
+| 10 | nextlevelbuilder/ui-ux-pro-max-skill | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) |
+| 11 | AI-resistance of materials science: the ch\^ateau fort in the AI era | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31364) |
+| 12 | Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31382) |
+| 13 | DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31455) |
+| 14 | AI Harms: Taxonomy, Dataset and Real-World Map | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31466) |
+| 15 | Directed open-endedness: a framework for inhabitable stories | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31511) |
+| 16 | Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31537) |
+| 17 | Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31555) |
+| 18 | Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31562) |
+| 19 | Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31608) |
+| 20 | Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31618) |
+| 21 | Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31549) |
+| 22 | Search-Budget Parity Auditing for AutoResearch in Recommender Systems | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31572) |
+| 23 | Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31590) |
+| 24 | A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31614) |
+| 25 | Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31619) |
+| 26 | Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31639) |
+| 27 | SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31640) |
+| 28 | Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31653) |
+| 29 | Unrelated Is Not Opposed: A Signed Scale for Meaning Preservation | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31726) |
+| 30 | NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://arxiv.org/abs/2612.31735) |
 | 31 | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) |
 | 32 | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) |
 | 33 | The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level | 0.0 | - | 待复核 | 2026-12-22 | [链接](https://huggingface.co/blog/qwen4-harness-adapters) |
