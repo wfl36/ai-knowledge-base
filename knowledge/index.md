@@ -6,15 +6,15 @@
 | # | 项目名称 | 评分 | 标签 | 状态 | 更新日期 | 链接 |
 |---|---------|------|------|------|---------|------|
 | 1 | 0x0funky/agent-sprite-forge | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/0x0funky/agent-sprite-forge) |
-| 2 | Thysrael/Horizon | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/Thysrael/Horizon) |
-| 3 | thisnick/agent-wechat | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/thisnick/agent-wechat) |
-| 4 | BitterSecurity/Decepticon | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/BitterSecurity/Decepticon) |
-| 5 | lusor-ai/lusor | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/lusor-ai/lusor) |
-| 6 | yushui2022/Moltskin-Browser | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/yushui2022/Moltskin-Browser) |
+| 2 | BitterSecurity/Decepticon | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/BitterSecurity/Decepticon) |
+| 3 | Thysrael/Horizon | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/Thysrael/Horizon) |
+| 4 | thisnick/agent-wechat | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/thisnick/agent-wechat) |
+| 5 | shinyobjectz/raea | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/shinyobjectz/raea) |
+| 6 | infiniflow/ragflow | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/infiniflow/ragflow) |
 | 7 | Panniantong/Agent-Reach | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/Panniantong/Agent-Reach) |
-| 8 | opendatalab/MinerU | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/opendatalab/MinerU) |
-| 9 | sergebulaev/linkedin-skills | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/sergebulaev/linkedin-skills) |
-| 10 | Leonxlnx/cinetic | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/Leonxlnx/cinetic) |
+| 8 | mattpocock/skills | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/mattpocock/skills) |
+| 9 | pbakaus/impeccable | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/pbakaus/impeccable) |
+| 10 | NousResearch/hermes-agent | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://github.com/NousResearch/hermes-agent) |
 | 11 | Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) |
 | 12 | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) |
 | 13 | The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level | 0.0 | - | 待复核 | 2026-12-29 | [链接](https://huggingface.co/blog/qwen4-harness-adapters) |

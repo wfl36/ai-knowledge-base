@@ -1,6 +1,6 @@
 {
   "last_updated": "2026-12-29",
-  "total_projects": 247,
+  "total_projects": 250,
   "total_dates": 14,
   "dates": [
     "2026-12-29",
@@ -21,7 +21,7 @@
   "top_tags": [
     {
       "name": "无",
-      "count": 247
+      "count": 250
     }
   ],
   "sources": [
@@ -31,7 +31,7 @@
     },
     {
       "name": "github",
-      "count": 61
+      "count": 64
     },
     {
       "name": "hackernews",
@@ -584,6 +584,38 @@
       }
     },
     {
+      "name": "NousResearch/hermes-agent",
+      "score": 0.0,
+      "status": "待复核",
+      "tags": [
+        "无"
+      ],
+      "date": "2026-12-29",
+      "date_dir": "2026-12-29",
+      "filename": "NousResearch-hermes-agent_0.0_2026-12-29.md",
+      "source_type": "github",
+      "description": "The agent that grows with you",
+      "summary": "LLM 调用失败或响应解析失败",
+      "tech_stack": [
+        "Python"
+      ],
+      "link": "https://github.com/NousResearch/hermes-agent",
+      "analysis": {
+        "tech": {
+          "score": 0.0,
+          "summary": "### 实用性 (评分: 0.0/10)"
+        },
+        "utility": {
+          "score": 0.0,
+          "summary": "### 社区活跃度 (评分: 0.0/10)"
+        },
+        "community": {
+          "score": 0.0,
+          "summary": "## 项目链接\nhttps://github.com/NousResearch/hermes-agent"
+        }
+      }
+    },
+    {
       "name": "Panniantong/Agent-Reach",
       "score": 0.0,
       "status": "待复核",
@@ -1128,6 +1160,38 @@
       }
     },
     {
+      "name": "infiniflow/ragflow",
+      "score": 0.0,
+      "status": "待复核",
+      "tags": [
+        "无"
+      ],
+      "date": "2026-12-29",
+      "date_dir": "2026-12-29",
+      "filename": "infiniflow-ragflow_0.0_2026-12-29.md",
+      "source_type": "github",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "summary": "LLM 调用失败或响应解析失败",
+      "tech_stack": [
+        "Go"
+      ],
+      "link": "https://github.com/infiniflow/ragflow",
+      "analysis": {
+        "tech": {
+          "score": 0.0,
+          "summary": "### 实用性 (评分: 0.0/10)"
+        },
+        "utility": {
+          "score": 0.0,
+          "summary": "### 社区活跃度 (评分: 0.0/10)"
+        },
+        "community": {
+          "score": 0.0,
+          "summary": "## 项目链接\nhttps://github.com/infiniflow/ragflow"
+        }
+      }
+    },
+    {
       "name": "lusor-ai/lusor",
       "score": 0.0,
       "status": "待复核",
@@ -1156,6 +1220,38 @@
         "community": {
           "score": 0.0,
           "summary": "## 项目链接\nhttps://github.com/lusor-ai/lusor"
+        }
+      }
+    },
+    {
+      "name": "mattpocock/skills",
+      "score": 0.0,
+      "status": "待复核",
+      "tags": [
+        "无"
+      ],
+      "date": "2026-12-29",
+      "date_dir": "2026-12-29",
+      "filename": "mattpocock-skills_0.0_2026-12-29.md",
+      "source_type": "github",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "summary": "LLM 调用失败或响应解析失败",
+      "tech_stack": [
+        "Shell"
+      ],
+      "link": "https://github.com/mattpocock/skills",
+      "analysis": {
+        "tech": {
+          "score": 0.0,
+          "summary": "### 实用性 (评分: 0.0/10)"
+        },
+        "utility": {
+          "score": 0.0,
+          "summary": "### 社区活跃度 (评分: 0.0/10)"
+        },
+        "community": {
+          "score": 0.0,
+          "summary": "## 项目链接\nhttps://github.com/mattpocock/skills"
         }
       }
     },
@@ -1192,6 +1288,38 @@
       }
     },
     {
+      "name": "pbakaus/impeccable",
+      "score": 0.0,
+      "status": "待复核",
+      "tags": [
+        "无"
+      ],
+      "date": "2026-12-29",
+      "date_dir": "2026-12-29",
+      "filename": "pbakaus-impeccable_0.0_2026-12-29.md",
+      "source_type": "github",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "summary": "LLM 调用失败或响应解析失败",
+      "tech_stack": [
+        "Rust"
+      ],
+      "link": "https://github.com/pbakaus/impeccable",
+      "analysis": {
+        "tech": {
+          "score": 0.0,
+          "summary": "### 实用性 (评分: 0.0/10)"
+        },
+        "utility": {
+          "score": 0.0,
+          "summary": "### 社区活跃度 (评分: 0.0/10)"
+        },
+        "community": {
+          "score": 0.0,
+          "summary": "## 项目链接\nhttps://github.com/pbakaus/impeccable"
+        }
+      }
+    },
+    {
       "name": "sergebulaev/linkedin-skills",
       "score": 0.0,
       "status": "待复核",
@@ -1220,6 +1348,38 @@
         "community": {
           "score": 0.0,
           "summary": "## 项目链接\nhttps://github.com/sergebulaev/linkedin-skills"
+        }
+      }
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "score": 0.0,
+      "status": "待复核",
+      "tags": [
+        "无"
+      ],
+      "date": "2026-12-29",
+      "date_dir": "2026-12-29",
+      "filename": "shinyobjectz-raea_0.0_2026-12-29.md",
+      "source_type": "github",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "summary": "LLM 调用失败或响应解析失败",
+      "tech_stack": [
+        "TypeScript"
+      ],
+      "link": "https://github.com/shinyobjectz/raea",
+      "analysis": {
+        "tech": {
+          "score": 0.0,
+          "summary": "### 实用性 (评分: 0.0/10)"
+        },
+        "utility": {
+          "score": 0.0,
+          "summary": "### 社区活跃度 (评分: 0.0/10)"
+        },
+        "community": {
+          "score": 0.0,
+          "summary": "## 项目链接\nhttps://github.com/shinyobjectz/raea"
         }
       }
     },
@@ -4616,38 +4776,6 @@
       }
     },
     {
-      "name": "mattpocock/skills",
-      "score": 0.0,
-      "status": "待复核",
-      "tags": [
-        "无"
-      ],
-      "date": "2026-12-19",
-      "date_dir": "2026-12-19",
-      "filename": "mattpocock-skills_0.0_2026-12-19.md",
-      "source_type": "github",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "summary": "LLM 调用失败或响应解析失败",
-      "tech_stack": [
-        "Shell"
-      ],
-      "link": "https://github.com/mattpocock/skills",
-      "analysis": {
-        "tech": {
-          "score": 0.0,
-          "summary": "### 实用性 (评分: 0.0/10)"
-        },
-        "utility": {
-          "score": 0.0,
-          "summary": "### 社区活跃度 (评分: 0.0/10)"
-        },
-        "community": {
-          "score": 0.0,
-          "summary": "## 项目链接\nhttps://github.com/mattpocock/skills"
-        }
-      }
-    },
-    {
       "name": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
       "score": 0.0,
       "status": "待复核",
@@ -6824,38 +6952,6 @@
       }
     },
     {
-      "name": "NousResearch/hermes-agent",
-      "score": 0.0,
-      "status": "待复核",
-      "tags": [
-        "无"
-      ],
-      "date": "2026-12-16",
-      "date_dir": "2026-12-16",
-      "filename": "NousResearch-hermes-agent_0.0_2026-12-16.md",
-      "source_type": "github",
-      "description": "The agent that grows with you",
-      "summary": "LLM 调用失败或响应解析失败",
-      "tech_stack": [
-        "Python"
-      ],
-      "link": "https://github.com/NousResearch/hermes-agent",
-      "analysis": {
-        "tech": {
-          "score": 0.0,
-          "summary": "### 实用性 (评分: 0.0/10)"
-        },
-        "utility": {
-          "score": 0.0,
-          "summary": "### 社区活跃度 (评分: 0.0/10)"
-        },
-        "community": {
-          "score": 0.0,
-          "summary": "## 项目链接\nhttps://github.com/NousResearch/hermes-agent"
-        }
-      }
-    },
-    {
       "name": "Phonon TTS now speaks 15 languages",
       "score": 0.0,
       "status": "待复核",
@@ -7963,6 +8059,7 @@
       "Launch HN: Tinfoil (YC P25): Verifiable Privacy for Cloud AI",
       "Leonxlnx/cinetic",
       "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "NousResearch/hermes-agent",
       "Panniantong/Agent-Reach",
       "Show HN: A big tech dev experience for an open source CMS",
       "Show HN: A tool to safely migrate GitHub Actions workflows to Ubuntu-slim runner",
@@ -7980,9 +8077,13 @@
       "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "Thysrael/Horizon",
       "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "infiniflow/ragflow",
       "lusor-ai/lusor",
+      "mattpocock/skills",
       "opendatalab/MinerU",
+      "pbakaus/impeccable",
       "sergebulaev/linkedin-skills",
+      "shinyobjectz/raea",
       "thisnick/agent-wechat",
       "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "yushui2022/Moltskin-Browser"
